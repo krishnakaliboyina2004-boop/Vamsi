@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime data -- never commit downloaded CSI files, generated Excel
+# workbooks, or audit logs.
+data/csi_originals/*
+data/output/*
+data/audit/*
+!data/csi_originals/.gitkeep
+!data/output/.gitkeep
+!data/audit/.gitkeep
+
+.env
